@@ -1,3 +1,43 @@
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+.envrc
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+myenv/
+
+# Python cache and compiled files
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Distribution and packaging
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+tempCodeRunnerFile.py
+
+# Local databases
+*.sqlite3
+
